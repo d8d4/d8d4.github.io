@@ -1,0 +1,7 @@
+baseURL = "https://<moniker>.github.io/"
+locale = "en-US"
+title = "CyberSecurity Notes"
+theme = "techly"
+
+[params]
+  description = "Home labs, web recon walkthroughs, Python scripts, and CTF writeups."

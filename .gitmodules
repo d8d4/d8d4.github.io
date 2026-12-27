@@ -1,0 +1,3 @@
+[submodule "themes/techly"]
+	path = themes/techly
+	url = https://github.com/m1rm/techly.git
