@@ -1,7 +1,43 @@
 baseURL = "https://<moniker>.github.io/"
 locale = "en-US"
-title = "CyberSecurity Notes"
+title = "d8d4 CyberSecurity Notes"
 theme = "techly"
 
 [params]
-  description = "Home labs, web recon walkthroughs, Python scripts, and CTF writeups."
+  description = "CyberSecurity Lab Walkthroughs, CTF Writeups, and Autodidactic Audacity"
+
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 20
+
+[params.footer]
+  showSocial = true
+  since = 2025
+  copyright = "// {d8d4} // lab notes from authorized systems for educational & defensive use."
+
+[[menu.social]]
+  name = "GitHub"
+  url = "https://github.com/d8d4"
+  weight = 10
+  [menu.social.params]
+    icon = "github"
+
+[[menu.social]]
+  name = "TryHackMe"
+  url = "https://tryhackme.com/p/d8d4"
+  weight = 20
+  [menu.social.params]
+    icon = "tryhackme"
+
+[[menu.social]]
+  name = "LinkedIn"
+  url = "https://www.linkedin.com/"
+  weight = 30
+  [menu.social.params]
+    icon = "linkedin"
